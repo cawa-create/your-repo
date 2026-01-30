@@ -1,0 +1,49 @@
+{
+    "mods": [
+        {
+            "id": "walker",
+            "name": "Ходилка-бродилка",
+            "description": "Простая игра с перемещением персонажа, сбором предметов и препятствиями",
+            "author": "Системный мод",
+            "version": "1.0",
+            "icon": "🚶‍♂️",
+            "script": "walker-mod.js"
+        },
+        {
+            "id": "circle",
+            "name": "Круг",
+            "description": "Анимированный разноцветный круг",
+            "author": "Системный мод",
+            "version": "1.0",
+            "icon": "🔴",
+            "script": "circle-mod.js"
+        },
+        {
+            "id": "square",
+            "name": "Квадрат",
+            "description": "Вращающийся квадрат с градиентом",
+            "author": "Системный мод",
+            "version": "1.0",
+            "icon": "🟦",
+            "script": "square-mod.js"
+        },
+        {
+            "id": "triangle",
+            "name": "Треугольник",
+            "description": "Пульсирующий треугольник",
+            "author": "Системный мод",
+            "version": "1.0",
+            "icon": "🔺",
+            "script": "triangle-mod.js"
+        },
+        {
+            "id": "particles",
+            "name": "Частицы",
+            "description": "Система частиц с физикой",
+            "author": "Системный мод",
+            "version": "1.0",
+            "icon": "✨",
+            "script": "particles-mod.js"
+        }
+    ]
+}
